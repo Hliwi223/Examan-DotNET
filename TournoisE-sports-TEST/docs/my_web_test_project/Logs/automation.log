@@ -1,0 +1,28 @@
+2024-06-27 17:53:57,926 - utilities.newCustomLogger - INFO - *************** Test_001_Login *****************
+2024-06-27 17:53:57,975 - utilities.newCustomLogger - INFO - ****Started Home page title test ****
+2024-06-27 17:53:57,975 - utilities.newCustomLogger - INFO - ****Opening URL****
+2024-06-27 17:54:02,452 - utilities.newCustomLogger - INFO - **** Home page title test passed ****
+2024-06-27 17:54:07,751 - utilities.newCustomLogger - INFO - ****Started Login Test****
+2024-06-27 17:54:16,340 - utilities.newCustomLogger - INFO - ****Login test passed ****
+2024-06-27 18:11:42,490 - utilities.newCustomLogger - INFO - *************** Test_001_Login *****************
+2024-06-27 18:11:42,506 - utilities.newCustomLogger - INFO - ****Started Home page title test ****
+2024-06-27 18:11:42,506 - utilities.newCustomLogger - INFO - ****Opening URL****
+2024-06-27 18:11:47,024 - utilities.newCustomLogger - INFO - **** Home page title test passed ****
+2024-06-27 18:11:52,267 - utilities.newCustomLogger - INFO - ****Started Login Test****
+2024-06-27 18:14:01,935 - utilities.newCustomLogger - INFO - ****Started Login Test****
+2024-06-27 22:34:02,555 - utilities.newCustomLogger - INFO - ****Started Login Test****
+2024-06-27 22:34:14,412 - utilities.newCustomLogger - INFO - ****Login test passed ****
+2025-02-19 09:26:04,405 - utilities.newCustomLogger - INFO - *************** Test_003_Login *****************
+2025-02-19 09:26:04,406 - utilities.newCustomLogger - INFO - ****Started Home page title test ****
+2025-02-19 09:26:04,406 - utilities.newCustomLogger - INFO - ****Opening URL****
+2025-02-19 09:26:08,616 - utilities.newCustomLogger - INFO - **** Home page title test passed ****
+2025-02-19 09:26:13,885 - utilities.newCustomLogger - INFO - ****Started Login Test****
+2025-02-19 20:44:17,826 - utilities.newCustomLogger - INFO - *************** Test_003_Login *****************
+2025-02-19 20:44:17,827 - utilities.newCustomLogger - INFO - ****Started Home page title test ****
+2025-02-19 20:44:17,827 - utilities.newCustomLogger - INFO - ****Opening URL****
+2025-02-19 20:44:19,844 - utilities.newCustomLogger - INFO - **** Home page title test passed ****
+2025-02-19 20:44:26,818 - utilities.newCustomLogger - INFO - ****Started Login Test****
+2025-02-27 17:43:27,678 - utilities.newCustomLogger - INFO - ****Started Login Test****
+2025-02-27 18:20:21,157 - utilities.newCustomLogger - INFO - *************** Test_003_Logout *****************
+2025-02-27 18:21:17,867 - utilities.newCustomLogger - INFO - *************** Test_003_Logout *****************
+2025-02-27 18:21:25,710 - utilities.newCustomLogger - INFO - **** Test Authentication Non passing case  passed ****
